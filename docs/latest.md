@@ -25,6 +25,14 @@
 | 转股溢价率 | 37.83 | 89.0 |
 | 偏债混基3年年化 | 3.86 | 52.5 |
 
+## 本次取数告警
+
+- EDB利率 2026-11-26~2026-12-16: LEGACY_USAGE: wind-mcp-skill 已更新到 4.0.0：不再按 server_type 调用，也不再提供 list-tools / list-servers。请重新读取本 Skill 的 SKILL.md，改用两步：node scripts/cli.mjs search "<要查的数据>" 找到工具，再 node scripts/cli.mjs call <toolName> '<参数JSON>' 取数。
+- PE 2026-11-26~2026-12-16: LEGACY_USAGE: wind-mcp-skill 已更新到 4.0.0：不再按 server_type 调用，也不再提供 list-tools / list-servers。请重新读取本 Skill 的 SKILL.md，改用两步：node scripts/cli.mjs search "<要查的数据>" 找到工具，再 node scripts/cli.mjs call <toolName> '<参数JSON>' 取数。
+- 股息率 2026-11-26~2026-12-16: LEGACY_USAGE: wind-mcp-skill 已更新到 4.0.0：不再按 server_type 调用，也不再提供 list-tools / list-servers。请重新读取本 Skill 的 SKILL.md，改用两步：node scripts/cli.mjs search "<要查的数据>" 找到工具，再 node scripts/cli.mjs call <toolName> '<参数JSON>' 取数。
+- 偏债混基 2026-11-26~2026-12-16: LEGACY_USAGE: wind-mcp-skill 已更新到 4.0.0：不再按 server_type 调用，也不再提供 list-tools / list-servers。请重新读取本 Skill 的 SKILL.md，改用两步：node scripts/cli.mjs search "<要查的数据>" 找到工具，再 node scripts/cli.mjs call <toolName> '<参数JSON>' 取数。
+- 转债溢价率 2026-11-26~2026-12-16: LEGACY_USAGE: wind-mcp-skill 已更新到 4.0.0：不再按 server_type 调用，也不再提供 list-tools / list-servers。请重新读取本 Skill 的 SKILL.md，改用两步：node scripts/cli.mjs search "<要查的数据>" 找到工具，再 node scripts/cli.mjs call <toolName> '<参数JSON>' 取数。
+
 ![温度走势](temperature.png)
 
 数据来源于万得 Wind 金融数据服务。
