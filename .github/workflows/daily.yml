@@ -59,19 +59,24 @@ jobs:
         if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
-      - name: 安装万得 MCP Skill
+      - name: 安装万得 MCP Skill（锁定 4.0.0 之前版本）
         if: steps.guard.outputs.skip != 'true'
         run: |
-          npx --yes --registry=https://registry.npmjs.org skills add https://github.com/Wind-Alice/AliceMarket.git \
-            --skill wind-mcp-skill -g -y \
-          || npx --yes --registry=https://registry.npmjs.org skills add https://gitee.com/WindAlice/AliceMarket.git \
-            --skill wind-mcp-skill -g -y
+          # wind-mcp-skill 4.0.0（2026-12-15）废弃了 call <server> <tool> 旧调用形式，
+          # thermometer/wind.py 仍在使用，故锁定上游提交 6bfcb5a（skill 2.0.4）。
+          # 迁移到新版 search/call CLI 后再解除锁定，不要改回跟随 latest。
+          git clone --quiet https://github.com/Wind-Alice/AliceMarket.git /tmp/AliceMarket \
+          || git clone --quiet https://gitee.com/WindAlice/AliceMarket.git /tmp/AliceMarket
+          git -C /tmp/AliceMarket checkout --quiet 6bfcb5a0a0
+          mkdir -p ~/.agents/skills
+          cp -r /tmp/AliceMarket/skills/wind-mcp-skill ~/.agents/skills/
           test -f ~/.agents/skills/wind-mcp-skill/scripts/cli.mjs
 
       - name: 计算温度
         if: steps.guard.outputs.skip != 'true'
         env:
           WIND_API_KEY: ${{ secrets.WIND_API_KEY }}
+          WIND_SKILL_AUTO_UPDATE: "0"
           MODE: ${{ github.event.inputs.mode || 'daily' }}
           START: ${{ github.event.inputs.start || '2021-11-01' }}
         run: |
