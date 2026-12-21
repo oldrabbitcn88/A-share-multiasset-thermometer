@@ -23,3 +23,4 @@ run_date,data_date,composite,stock,bond,cb,mr,stock_minus_bond,regime,n_factors,
 2026-12-16,2026-12-16,53.4,16.67,79.09,66.88,53.45,-62.42,中性,8,
 2026-12-18,2026-12-17,53.34,16.59,79.14,65.33,54.34,-62.55,中性,8,
 2026-12-19,2026-12-18,53.76,16.89,79.0,64.87,56.54,-62.11,中性,8,"偏债混基 2026-11-29~2026-12-19: LEGACY_USAGE: wind-mcp-skill 已更新到 4.0.0：不再按 server_type 调用，也不再提供 list-tools / list-servers。请重新读取本 Skill 的 SKILL.md，改用两步：node scripts/cli.mjs search ""<要查的数据>"" 找到工具，再 node scripts/cli.mjs call <toolName> '<参数JSON>' 取数。 | 转债溢价率 2026-11-29~2026-12-19: LEGACY_USAGE: wind-mcp-skill 已更新到 4.0.0：不再按 server_type 调用，也不再提供 list-tools / list-servers。请重新读取本 Skill 的 SKILL.md，改用两步：node scripts/cli.mjs search ""<要查的数据>"" 找到工具，再 node scripts/cli.mjs call <toolName> '<参数JSON>' 取数。"
+2026-12-22,2026-12-21,54.01,17.15,78.75,65.61,57.31,-61.6,中性,8,
